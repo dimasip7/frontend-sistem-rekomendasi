@@ -133,7 +133,7 @@ async function handleFormSubmit(e) {
 
     try {
         // Send data to backend API
-        const response = await fetch('https://dimasip7-backend-sistem-rekomendasi.hf.space/recommendation/', {
+        const response = await fetch('https://dimasip7-backend-sistem-rekomendasi.hf.space/recommendations/', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json'
